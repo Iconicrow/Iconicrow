@@ -20,6 +20,7 @@ I build production AI systems that sit inside real engineering and operations wo
 
 ## Selected projects
 
+- **[Agent Arena](https://github.com/Iconicrow/agent-arena)** — a visible AI software team: give it a spec, watch agents clarify, design, build, test and review, and get a real PR plus a replay with computed requirement coverage, cost and every decision. Building in public; [live site](https://agent-arena.manishboya01.workers.dev). Next.js/TypeScript, LangGraph, MCP, evals in CI.
 - **Personal Finance Intelligence Portal** *(private)* — Next.js/TypeScript + FastAPI/PostgreSQL. Encrypted household finance records, document extraction with review-before-save, deterministic reminders, audit logging, and an AI assistant that answers only from your own data with citations.
 - **Machine Learning for Social Network Analysis** — graph-based ML over manually curated student social graphs, modelling how network attributes relate to GPA and subject grades. Python, NetworkX, PyTorch, scikit-learn.
 - **Movie Semantic Search** — prompt-driven navigation of film content at frame, shot, and scene level using character detection and semantic search. Python, OpenCV, YOLOv7, LangChain.
